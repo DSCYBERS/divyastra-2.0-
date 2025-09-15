@@ -1,0 +1,26 @@
+# Core Dependencies - Essential for operation
+httpx>=0.24.0
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+pyyaml>=5.4.0
+
+# System monitoring
+psutil>=5.8.0
+
+# Security testing tools  
+python-nmap>=0.7.0
+cryptography>=3.4.0
+paramiko>=2.8.0
+
+# AI and analysis (Optional but recommended)
+openai>=1.0.0
+
+# Report generation
+jinja2>=3.0.0
+
+# Async processing
+aiohttp>=3.8.0
+
+# Optional enhancements
+dnspython>=2.1.0
+netaddr>=0.8.0
